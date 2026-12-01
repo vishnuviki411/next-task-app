@@ -1,0 +1,15 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; font-family: system-ui, sans-serif; }
+main { max-width: 480px; margin: 40px auto; }
+form, nav, li { display: flex; gap: 8px; }
+form input { flex: 1; min-width: 0; }
+input, button { font: inherit; padding: 8px 12px; }
+button { cursor: pointer; }
+nav { margin: 16px 0; }
+nav button { text-transform: capitalize; }
+nav button.selected { background: #2563eb; border-color: #2563eb; color: white; }
+ul { list-style: none; padding: 0; }
+li { align-items: center; padding: 8px 0; border-bottom: 1px solid #8884; }
+li label { flex: 1; display: flex; gap: 8px; align-items: center; overflow-wrap: anywhere; }
+.done span { text-decoration: line-through; opacity: 0.6; }
